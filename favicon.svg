@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">rpophessagr favicon</title>
+  <desc id="desc">A warm paper-toned square with a lowercase r in dark serif type.</desc>
+  <rect width="64" height="64" rx="14" fill="#f4efe6"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#171311" stroke-opacity="0.14"/>
+  <text
+    x="32"
+    y="40"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="34"
+    font-style="italic"
+    fill="#171311"
+  >r</text>
+</svg>
